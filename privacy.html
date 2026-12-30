@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>隐私政策 · Privacy Policy — Motion &amp; Still</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --fg: #ffffff;
+      --gray: #9e9ea3;
+      --dim: #7c7c82;
+      --hair: #222226;
+      --place: #ffc078;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 24px 72px;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.75;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--hair);
+    }
+    .back { color: var(--gray); text-decoration: none; font-size: 15px; }
+    .back:hover { color: var(--fg); }
+    .lang-btn {
+      background: #1c1c1e;
+      color: var(--fg);
+      border: none;
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    h1 { font-size: 32px; margin: 36px 0 8px; letter-spacing: 0.5px; }
+    .meta { font-size: 13px; color: var(--dim); margin-bottom: 32px; }
+    h2 {
+      font-size: 18px;
+      margin: 28px 0 10px;
+      padding-top: 22px;
+      border-top: 1px solid var(--hair);
+    }
+    p, li { color: var(--gray); font-size: 15.5px; margin: 0 0 12px; }
+    ul { padding-left: 20px; margin: 0 0 12px; }
+    a { color: var(--place); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--hair);
+      font-size: 13px;
+      color: var(--dim);
+    }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="zh"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+    body.en span[data-lang="en"] { display: inline; }
+    span[data-lang="zh"] { display: inline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="back" href="index.html">‹ <span data-lang="zh">动静</span><span data-lang="en">Motion &amp; Still</span></a>
+      <button class="lang-btn" id="langToggle" type="button">English</button>
+    </div>
+
+    <div data-lang="zh">
+      <h1>隐私政策</h1>
+      <div class="meta">生效日期：2026 年 12 月 30 日 · 应用名称：动静（Motion &amp; Still）</div>
+
+      <p>「动静（Motion &amp; Still）」（以下简称“本应用”）尊重并保护你的隐私。本应用不设账号、不接入任何第三方广告、统计或追踪 SDK，也不会将你的位置或运动数据上传至开发者服务器。</p>
+
+      <h2>1. 本应用不收集的数据</h2>
+      <ul>
+        <li>不收集姓名、手机号、邮箱等身份信息；</li>
+        <li>不建立开发者云端数据库，不保存你的历史位置轨迹或历史活动记录；</li>
+        <li>不进行跨应用追踪（<code>NSPrivacyTracking = false</code>），不使用广告标识符（IDFA）。</li>
+      </ul>
+
+      <h2>2. 系统权限及其用途</h2>
+      <ul>
+        <li><strong>位置信息（使用期间）</strong>：仅在你打开本应用时，用于显示你此刻的城市、街道与门牌、经纬度、海拔与朝向。</li>
+        <li><strong>Apple 反向地理编码</strong>：将经纬度转换为城市和地名时，会通过 Apple 系统框架（MapKit / CoreLocation）向 Apple 系统服务发起查询；该请求由 Apple 系统处理，开发者服务器不会收到任何位置信息。</li>
+        <li><strong>运动与健身</strong>：用于在你的设备内存中读取今天的活动状态（停留、跑步、走路、骑行、乘车）与系统估算步数，并生成当日时间分布。数据仅在内存中计算，跨过零点自动清空，不写入磁盘历史。</li>
+        <li><strong>气压计</strong>：仅在设备支持且前台运行时读取当前环境气压（hPa），不保存、不上传。</li>
+        <li><strong>相册（仅添加）</strong>：仅当你主动点击「保存到相册」时，用于把你生成的分享图片写入系统相册。本应用不会读取你的相册内容。</li>
+      </ul>
+
+      <h2>3. 分享隐私控制</h2>
+      <p>在你分享整页图片前，可以随时开启「隐藏地名」（隐藏具体地名与门牌，保留城市与区）或「隐藏经纬度」（移除纬度与经度行）。分享与否完全由你决定。</p>
+
+      <h2>4. 本地偏好设置</h2>
+      <p>本应用仅使用 iOS 系统提供的 <code>UserDefaults</code> 保存两项非敏感界面状态：是否已完成首次引导，以及是否已展示过图表缩放手势提示。</p>
+
+      <h2>5. 儿童隐私</h2>
+      <p>本应用不针对 13 岁以下儿童收集任何个人信息。</p>
+
+      <h2>6. 政策更新</h2>
+      <p>若本应用功能或隐私实践发生变更，我们将同步更新本页面并标注新的生效日期。</p>
+
+      <h2>7. 联系我们</h2>
+      <p>如果你对本隐私政策有任何疑问或建议，请发邮件至：<a href="mailto:next_iosapp_feedback@hotmail.com">next_iosapp_feedback@hotmail.com</a>。</p>
+    </div>
+
+    <div data-lang="en">
+      <h1>Privacy Policy</h1>
+      <div class="meta">Effective Date: December 30, 2026 · App: Motion &amp; Still</div>
+
+      <p>Motion &amp; Still (“the App”) respects and protects your privacy. The App requires no account, contains no third-party advertising, analytics, or tracking SDKs, and never sends your location or motion data to developer servers.</p>
+
+      <h2>1. Data We Do Not Collect</h2>
+      <ul>
+        <li>No name, phone number, email address, or other personal identifiers;</li>
+        <li>No developer-operated cloud database, no stored location history, and no saved daily activity logs;</li>
+        <li>No cross-app tracking (<code>NSPrivacyTracking = false</code>) and no advertising identifiers (IDFA).</li>
+      </ul>
+
+      <h2>2. Permissions and How They Are Used</h2>
+      <ul>
+        <li><strong>Location (While Using the App)</strong>: Read only while the App is open to display your current city, place name, latitude, longitude, altitude, and heading.</li>
+        <li><strong>Apple Reverse Geocoding</strong>: Converting coordinates into a city and place name uses Apple’s system frameworks (MapKit / CoreLocation). Those requests are handled by Apple’s services; developer servers never receive any location data.</li>
+        <li><strong>Motion &amp; Fitness</strong>: Used in device memory to read today’s activity states (Still, Running, Walking, Cycling, In Vehicle) and system-estimated step counts. Everything is computed in memory only and resets automatically at midnight.</li>
+        <li><strong>Barometer</strong>: Read in the foreground on supported devices to display ambient atmospheric pressure (hPa). Never saved or uploaded.</li>
+        <li><strong>Photos (Add Only)</strong>: Used solely when you tap “Save to Photos” to write the share image you generated into your photo library. The App never reads your photo library.</li>
+      </ul>
+
+      <h2>3. Share Privacy Controls</h2>
+      <p>Before sharing or saving an image, you can toggle “Hide Place” (hides street and place name while keeping city and district) and “Hide Coordinates” (removes latitude and longitude rows). Sharing is entirely under your control.</p>
+
+      <h2>4. Local Preferences</h2>
+      <p>The App uses Apple’s <code>UserDefaults</code> solely to store two non-personal UI flags: whether you have completed onboarding and whether the chart zoom hint has been shown.</p>
+
+      <h2>5. Children’s Privacy</h2>
+      <p>The App does not knowingly collect personal information from children under 13.</p>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>If our privacy practices change, we will update this page with a revised effective date.</p>
+
+      <h2>7. Contact</h2>
+      <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:next_iosapp_feedback@hotmail.com">next_iosapp_feedback@hotmail.com</a>.</p>
+    </div>
+
+    <div class="footer">
+      <span data-lang="zh">© 2026 Motion &amp; Still（动静） · <a href="support.html">技术支持</a></span>
+      <span data-lang="en">© 2026 Motion &amp; Still · <a href="support.html">Support</a></span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('langToggle');
+      function setLang(en) {
+        document.body.classList.toggle('en', en);
+        document.documentElement.lang = en ? 'en' : 'zh-Hans';
+        btn.textContent = en ? '中文' : 'English';
+      }
+      const isEn = !navigator.language.toLowerCase().startsWith('zh');
+      setLang(isEn);
+      btn.addEventListener('click', () => setLang(!document.body.classList.contains('en')));
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>动静 · Motion &amp; Still</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --fg: #ffffff;
+      --gray: #9e9ea3;
+      --dim: #7c7c82;
+      --hair: #222226;
+      --place: #ffc078;
+      --stay: #ffb440;
+      --run: #ff6e65;
+      --walk: #5edb7d;
+      --bike: #86dcff;
+      --ride: #cd7ef5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 24px 64px;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 680px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--hair);
+    }
+    .wordmark {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: 2px;
+    }
+    .wordmark .dot {
+      width: 4px; height: 4px; border-radius: 50%; background: rgba(255,255,255,0.9);
+    }
+    .wordmark .en {
+      font-size: 11px; letter-spacing: 1.8px; color: var(--dim); font-weight: 600;
+    }
+    .lang-btn {
+      background: #1c1c1e;
+      color: var(--fg);
+      border: none;
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    h1 {
+      font-size: 38px;
+      letter-spacing: 1px;
+      margin: 44px 0 12px;
+      line-height: 1.2;
+    }
+    .subtitle {
+      font-size: 18px;
+      color: var(--gray);
+      margin: 0 0 28px;
+    }
+    .bar {
+      display: flex;
+      height: 8px;
+      border-radius: 999px;
+      overflow: hidden;
+      margin: 28px 0 36px;
+      background: #2c2c2e;
+    }
+    .bar span { display: block; height: 100%; }
+    .links {
+      border-top: 1px solid var(--hair);
+      margin-top: 32px;
+    }
+    .link-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 0;
+      color: var(--fg);
+      text-decoration: none;
+      border-bottom: 1px solid var(--hair);
+      font-size: 17px;
+    }
+    .link-row:hover { opacity: 0.72; }
+    .link-row span.arrow { color: var(--dim); }
+    .footer {
+      margin-top: 48px;
+      font-size: 13px;
+      color: var(--dim);
+    }
+    .footer a { color: var(--gray); text-decoration: none; }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="zh"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+    body.en span[data-lang="en"] { display: inline; }
+    span[data-lang="zh"] { display: inline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="wordmark">
+        <span data-lang="zh">动静</span>
+        <span class="dot" data-lang="zh"></span>
+        <span class="en">MOTION &amp; STILL</span>
+      </div>
+      <button class="lang-btn" id="langToggle" type="button">English</button>
+    </div>
+
+    <div data-lang="zh">
+      <h1>看一眼此刻，看懂今天。</h1>
+      <p class="subtitle">打开即读取：你此刻在哪，今天如何度过动与静。不保存历史、不设账号、不接入追踪 SDK。</p>
+    </div>
+    <div data-lang="en">
+      <h1>See this moment. Understand today.</h1>
+      <p class="subtitle">Open and read right away: where you are now, and how today balanced stillness and motion. No history saved, no account, no tracking SDKs.</p>
+    </div>
+
+    <div class="bar" aria-hidden="true">
+      <span style="width: 56%; background: var(--stay);"></span>
+      <span style="width: 10%; background: var(--run);"></span>
+      <span style="width: 14%; background: var(--walk);"></span>
+      <span style="width: 9%; background: var(--bike);"></span>
+      <span style="width: 6%; background: var(--ride);"></span>
+    </div>
+
+    <div class="links">
+      <a class="link-row" href="privacy.html">
+        <span data-lang="zh">隐私政策</span>
+        <span data-lang="en">Privacy Policy</span>
+        <span class="arrow">›</span>
+      </a>
+      <a class="link-row" href="support.html">
+        <span data-lang="zh">技术支持与常见问题</span>
+        <span data-lang="en">Support &amp; FAQ</span>
+        <span class="arrow">›</span>
+      </a>
+      <a class="link-row" href="mailto:next_iosapp_feedback@hotmail.com">
+        <span>next_iosapp_feedback@hotmail.com</span>
+        <span class="arrow">↗</span>
+      </a>
+    </div>
+
+    <div class="footer">
+      <span data-lang="zh">© 2026 Motion &amp; Still（动静） · 只做一件事，尽量少做。</span>
+      <span data-lang="en">© 2026 Motion &amp; Still · One job, done simply.</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('langToggle');
+      function setLang(en) {
+        document.body.classList.toggle('en', en);
+        document.documentElement.lang = en ? 'en' : 'zh-Hans';
+        btn.textContent = en ? '中文' : 'English';
+      }
+      const isEn = !navigator.language.toLowerCase().startsWith('zh');
+      setLang(isEn);
+      btn.addEventListener('click', () => setLang(!document.body.classList.contains('en')));
+    })();
+  </script>
+</body>
+</html>
