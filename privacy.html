@@ -92,7 +92,7 @@
       <ul>
         <li><strong>位置信息（使用期间）</strong>：仅在你打开本应用时，用于显示你此刻的城市、街道与门牌、经纬度、海拔与朝向。</li>
         <li><strong>Apple 反向地理编码</strong>：将经纬度转换为城市和地名时，会通过 Apple 系统框架（MapKit / CoreLocation）向 Apple 系统服务发起查询；该请求由 Apple 系统处理，开发者服务器不会收到任何位置信息。</li>
-        <li><strong>运动与健身</strong>：用于在你的设备内存中读取今天的活动状态（停留、跑步、走路、骑行、乘车）与系统估算步数，并生成当日时间分布。数据仅在内存中计算，跨过零点自动清空，不写入磁盘历史。</li>
+        <li><strong>运动与健身</strong>：用于在你的设备内存中判断此刻处于「静」还是「动」，计算相对爬升与姿态稳定度，并生成今日脉搏与累计步数。数据仅在内存中计算，跨过零点自动清空，不写入磁盘历史。</li>
         <li><strong>气压计</strong>：仅在设备支持且前台运行时读取当前环境气压（hPa），不保存、不上传。</li>
         <li><strong>相册（仅添加）</strong>：仅当你主动点击「保存到相册」时，用于把你生成的分享图片写入系统相册。本应用不会读取你的相册内容。</li>
       </ul>
@@ -130,7 +130,7 @@
       <ul>
         <li><strong>Location (While Using the App)</strong>: Read only while the App is open to display your current city, place name, latitude, longitude, altitude, and heading.</li>
         <li><strong>Apple Reverse Geocoding</strong>: Converting coordinates into a city and place name uses Apple’s system frameworks (MapKit / CoreLocation). Those requests are handled by Apple’s services; developer servers never receive any location data.</li>
-        <li><strong>Motion &amp; Fitness</strong>: Used in device memory to read today’s activity states (Still, Running, Walking, Cycling, In Vehicle) and system-estimated step counts. Everything is computed in memory only and resets automatically at midnight.</li>
+        <li><strong>Motion &amp; Fitness</strong>: Used in device memory to detect Still vs. Motion, read relative climb and posture stability, and build today’s pulse bar and step total. Everything is computed in memory only and resets automatically at midnight.</li>
         <li><strong>Barometer</strong>: Read in the foreground on supported devices to display ambient atmospheric pressure (hPa). Never saved or uploaded.</li>
         <li><strong>Photos (Add Only)</strong>: Used solely when you tap “Save to Photos” to write the share image you generated into your photo library. The App never reads your photo library.</li>
       </ul>
