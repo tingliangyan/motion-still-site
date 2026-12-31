@@ -95,14 +95,14 @@
       <h2>为什么拒绝权限后没有数据显示？</h2>
       <p>本应用不保存历史也不伪造数据。若你跳过了「位置」或「运动与健身」权限，可前往系统 <strong>设置 › 动静</strong> 重新开启，切回 App 后会自动刷新。</p>
 
-      <h2>为什么走了几十步，但「走路」时长还是 0 分钟？</h2>
-      <p>为了过滤短暂起身、拿杯水等零碎抖动，连续移动满 <strong>3 分钟</strong> 才会算作一段正式运动时长；短于 3 分钟的步数仍会如实计入步数合计与「每 2 小时」列表中。</p>
+      <h2>为什么「相对爬升」每次打开都从 0 m 开始？</h2>
+      <p>相对爬升来自气压计的相对高度变化，每次打开 App（或从后台切回前台）会以当前高度为基准 0 m，方便你即时观察上下楼梯、乘电梯或爬坡的起伏。</p>
 
-      <h2>为什么柱状图里看不到零碎步数？</h2>
-      <p>分类页柱状图按固定柱宽展示满 3 分钟的连续运动段；低于 3 分钟的零碎步数会直接计入下方「每 2 小时」列表和顶部合计，并在图下方给出说明。</p>
+      <h2>为什么只显示「静」和「动」，不再区分步行/骑行/乘车？</h2>
+      <p>系统活动分类在室内、等红灯或慢走时通常存在数秒延迟且偶有误判。为了确保界面上的每一项信息都准确、直接、无滞后，我们只保留可靠的「静 / 动」二元状态。</p>
 
-      <h2>为什么「已停留」的时间和刚才不一样？</h2>
-      <p>「已停留」起点来自当日时间轴里最后一段停留的开始时间。如果今天还没有满 3 分钟的运动，停留起点就是今天 00:00；如果有过满 3 分钟的运动，则从那段运动结束开始计时。</p>
+      <h2>「今日脉搏」是怎么计算的？</h2>
+      <p>持续满 3 分钟的移动计入「动」，其余时间计入「静」，跨过零点自动清空，不保存任何历史记录。</p>
 
       <h2>为什么需要「隐藏地名」和「隐藏经纬度」？</h2>
       <p>分享前开启「隐藏地名」会把具体地名与街道门牌替换为闭眼图标（保留城市与区）；开启「隐藏经纬度」会直接移除纬度与经度两行，方便你在社交媒体安心分享。</p>
@@ -119,14 +119,14 @@
       <h2>Why is data missing after skipping permissions?</h2>
       <p>Motion &amp; Still never saves history or fabricates data. Open iOS <strong>Settings › Motion &amp; Still</strong> to enable Location or Motion &amp; Fitness—the app refreshes immediately when you return.</p>
 
-      <h2>Why do I have steps but 0 min of Walking?</h2>
-      <p>To filter brief indoor movements, continuous motion must last at least <strong>3 minutes</strong> to count toward motion duration. Shorter bursts still count accurately toward your total step count and 2-hour list.</p>
+      <h2>Why does “Climb” start at ±0 m when I open the app?</h2>
+      <p>Relative climb comes from the barometer’s relative altitude sensor and resets to 0 m whenever you open the app (or return from the background), letting you track stairs, elevators, or hills from that moment.</p>
 
-      <h2>Why don’t brief steps appear as bars in the chart?</h2>
-      <p>Chart bars display continuous sessions of 3 minutes or longer. Brief steps outside those sessions remain included in the total and in the “Every 2 hours” list below, with a note underneath the chart.</p>
+      <h2>Why does the app only show Still and Motion instead of specific activities?</h2>
+      <p>System activity classification often lags by several seconds or misreads indoor stops. To keep every readout accurate and responsive, Motion &amp; Still intentionally shows only the reliable binary Still / Motion state.</p>
 
-      <h2>How is “Stayed” duration calculated?</h2>
-      <p>It starts from the beginning of the last Still segment in today’s timeline—either 00:00 (if you haven’t had 3+ minutes of continuous movement today) or right after your latest 3+ minute movement session ended.</p>
+      <h2>How is “Today’s Pulse” calculated?</h2>
+      <p>Continuous movement lasting 3+ minutes counts as Motion; the rest counts as Still. Everything stays in memory and resets automatically at midnight.</p>
 
       <h2>What do “Hide Place” and “Hide Coordinates” do when sharing?</h2>
       <p>“Hide Place” replaces the specific place name and street address with an eye-slash icon while keeping your city and district. “Hide Coordinates” removes the latitude and longitude rows entirely.</p>
